@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 Surron Ultra Bee vs Your Current eMTB — Complete Safety Comparison</title>
+    <meta name="description" content="Side-by-side comparison: 2025 Surron Ultra Bee HP vs 2024 Surron Ultra Bee vs Giant Fathom 2022 eMTB conversion. Safety, performance, range, brakes, and value in AUD.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-card: #1a1a28;
+            --bg-card-hover: #222235;
+            --border: #2a2a40;
+            --border-light: #3a3a55;
+            --text-primary: #f0f0f5;
+            --text-secondary: #a0a0b8;
+            --text-muted: #6a6a80;
+            --accent: #ff6b35;
+            --accent-glow: rgba(255, 107, 53, 0.15);
+            --accent-light: #ff8f5e;
+            --green: #22c55e;
+            --green-glow: rgba(34, 197, 94, 0.12);
+            --green-dark: #15803d;
+            --red: #ef4444;
+            --red-glow: rgba(239, 68, 68, 0.1);
+            --amber: #f59e0b;
+            --blue: #3b82f6;
+            --cyan: #06b6d4;
+            --surron-orange: #ff6b35;
+            --mtb-teal: #14b8a6;
+            --radius: 12px;
+            --radius-lg: 20px;
+            --shadow: 0 4px 24px rgba(0,0,0,0.3);
+            --shadow-lg: 0 8px 48px rgba(0,0,0,0.5);
+            --max-width: 1200px;
+        }
+
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        ::selection { background: var(--accent); color: #fff; }
+
+        .bg-grid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image:
+                linear-gradient(rgba(255,107,53,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,107,53,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .bg-glow {
+            position: fixed;
+            top: -20%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255,107,53,0.08) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+            animation: glowPulse 8s ease-in-out infinite alternate;
+        }
+
+        .bg-glow-2 {
+            position: fixed;
+            bottom: -20%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(20,184,166,0.05) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+            animation: glowPulse 10s ease-in-out infinite alternate-reverse;
+        }
+
+        @keyframes glowPulse {
+            0% { opacity: 0.5; transform: scale(1); }
+            100% { opacity: 1; transform: scale(1.2); }
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            padding: 16px 0;
+            transition: all 0.3s;
+            background: transparent;
+        }
+
+        nav.scrolled {
+            background: rgba(10,10,15,0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            padding: 10px 0;
+        }
+
+        nav .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 18px;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+
+        .nav-logo span { color: var(--accent); }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.2s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--text-primary); }
+        .nav-links a:hover::after { width: 100%; }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 120px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 50% 50%, rgba(255,107,53,0.1) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            background: var(--accent-glow);
+            border: 1px solid rgba(255,107,53,0.2);
+            border-radius: 100px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--accent-light);
+            margin-bottom: 24px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 64px);
+            font-weight: 900;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, var(--accent), #ffb347);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: var(--text-secondary);
+            max-width: 520px;
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent), #e85d2c);
+            color: #fff;
+            box-shadow: 0 4px 20px rgba(255,107,53,0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(255,107,53,0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-light);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            background: var(--accent-glow);
+        }
+
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-card-stack {
+            position: relative;
+            width: 100%;
+            max-width: 480px;
+        }
+
+        .hero-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent), #ffb347);
+        }
+
+        .hero-card h3 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 16px;
+        }
+
+        .hero-stat-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .hero-stat {
+            padding: 12px 16px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .hero-stat-label {
+            font-size: 11px;
+            font-weight: 500;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .hero-stat-value {
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 4px;
+        }
+
+        .hero-stat-value.accent { color: var(--accent); }
+        .hero-stat-value.green { color: var(--green); }
+
+        .hero-verdict {
+            margin-top: 16px;
+            padding: 14px 18px;
+            background: var(--green-glow);
+            border: 1px solid rgba(34,197,94,0.2);
+            border-radius: 10px;
+            font-size: 14px;
+            color: var(--green);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        section { padding: 100px 0; }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: clamp(28px, 3.5vw, 42px);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .section-subtitle {
+            font-size: 17px;
+            color: var(--text-secondary);
+            max-width: 640px;
+            line-height: 1.7;
+        }
+
+        .section-header { margin-bottom: 48px; }
+        .section-header.centered { text-align: center; }
+        .section-header.centered .section-subtitle { margin: 0 auto; }
+
+        .compare-wrapper {
+            overflow-x: auto;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+            background: var(--bg-card);
+            box-shadow: var(--shadow);
+        }
+
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 640px;
+        }
+
+        .compare-table th {
+            padding: 20px 24px;
+            text-align: left;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--border);
+            background: rgba(255,255,255,0.02);
+        }
+
+        .compare-table th:first-child { width: 28%; }
+        .compare-table th:not(:first-child) {
+            text-align: center;
+            width: 24%;
+        }
+
+        .compare-table th .model-name {
+            display: block;
+            font-size: 14px;
+            color: var(--text-primary);
+            text-transform: none;
+            letter-spacing: 0;
+            margin-top: 4px;
+            font-weight: 800;
+        }
+
+        .compare-table th .model-year {
+            display: block;
+            font-size: 11px;
+            color: var(--text-muted);
+            text-transform: none;
+            letter-spacing: 0;
+            font-weight: 500;
+        }
+
+        .compare-table th .model-badge {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 100px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-top: 6px;
+        }
+
+        .badge-surron { background: var(--accent); color: #fff; }
+        .badge-2024 { background: #f59e0b; color: #000; }
+        .badge-emtb { background: var(--mtb-teal); color: #000; }
+
+        .compare-table td {
+            padding: 14px 24px;
+            border-bottom: 1px solid var(--border);
+            font-size: 14px;
+            vertical-align: middle;
+        }
+
+        .compare-table tr:last-child td { border-bottom: none; }
+
+        .compare-table td:first-child {
+            font-weight: 600;
+            color: var(--text-secondary);
+            white-space: nowrap;
+        }
+
+        .compare-table td:not(:first-child) {
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .compare-table .category-row td {
+            font-weight: 700;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            background: rgba(255,107,53,0.04);
+            padding: 10px 24px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .compare-table .best { color: var(--green); }
+        .compare-table .best::after { content: ' ★'; font-size: 12px; }
+        .compare-table .worst { color: var(--text-muted); }
+        .compare-table td .check { color: var(--green); font-weight: 700; }
+        .compare-table td .cross { color: var(--red); font-weight: 700; }
+        .compare-table td .partial { color: var(--amber); }
+
+        .safety-section { position: relative; }
+
+        .safety-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 50% 0%, rgba(34,197,94,0.05) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .safety-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .safety-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .safety-card:hover {
+            border-color: var(--border-light);
+            background: var(--bg-card-hover);
+            transform: translateY(-2px);
+        }
+
+        .safety-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+        }
+
+        .safety-card.win::before { background: linear-gradient(90deg, var(--green), #4ade80); }
+        .safety-card.win { border-color: rgba(34,197,94,0.2); }
+        .safety-card.danger::before { background: linear-gradient(90deg, var(--red), #f87171); }
+        .safety-card.danger { border-color: rgba(239,68,68,0.15); }
+
+        .safety-card-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            margin-bottom: 16px;
+        }
+
+        .safety-card.win .safety-card-icon { background: var(--green-glow); }
+        .safety-card.danger .safety-card-icon { background: var(--red-glow); }
+
+        .safety-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .safety-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        .safety-card .winner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            margin-top: 14px;
+            padding: 4px 12px;
+            background: var(--green-glow);
+            border: 1px solid rgba(34,197,94,0.2);
+            border-radius: 100px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--green);
+        }
+
+        .safety-card .danger-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            margin-top: 14px;
+            padding: 4px 12px;
+            background: var(--red-glow);
+            border: 1px solid rgba(239,68,68,0.2);
+            border-radius: 100px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--red);
+        }
+
+        .specs-showcase {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .specs-showcase .bike-col {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .specs-showcase .bike-col:hover {
+            border-color: var(--border-light);
+            background: var(--bg-card-hover);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .specs-showcase .bike-col.featured {
+            border-color: rgba(255,107,53,0.3);
+            position: relative;
+        }
+
+        .specs-showcase .bike-col.featured::before {
+            content: 'RECOMMENDED';
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            padding: 4px 10px;
+            background: var(--accent);
+            color: #fff;
+            font-size: 10px;
+            font-weight: 700;
+            border-radius: 100px;
+            letter-spacing: 0.04em;
+        }
+
+        .bike-col-name {
+            font-size: 20px;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .bike-col-year {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .bike-col-price {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .bike-col-specs {
+            text-align: left;
+            list-style: none;
+        }
+
+        .bike-col-specs li {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 13px;
+        }
+
+        .bike-col-specs li:last-child { border-bottom: none; }
+        .bike-col-specs .label { color: var(--text-muted); }
+        .bike-col-specs .value { font-weight: 600; }
+
+        .bike-col-cta {
+            margin-top: 24px;
+            width: 100%;
+        }
+
+        .verdict {
+            background: linear-gradient(135deg, var(--bg-card), rgba(255,107,53,0.08));
+            border: 1px solid rgba(255,107,53,0.2);
+            border-radius: var(--radius-lg);
+            padding: 48px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .verdict h3 {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            color: var(--accent);
+        }
+
+        .verdict p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-size: 15px;
+            margin-bottom: 16px;
+        }
+
+        .verdict-points {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        .verdict-point {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            padding: 16px 20px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
+
+        .verdict-point-icon {
+            font-size: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .verdict-point h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .verdict-point p {
+            font-size: 13px;
+            margin-bottom: 0;
+            line-height: 1.5;
+        }
+
+        .quote-section {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .quote-block {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .quote-block blockquote {
+            font-size: clamp(20px, 2.5vw, 28px);
+            font-weight: 600;
+            line-height: 1.5;
+            color: var(--text-primary);
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .quote-block cite {
+            font-style: normal;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* Brake size visual */
+        .brake-visual {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            margin: 24px 0;
+            flex-wrap: wrap;
+        }
+
+        .brake-circle {
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 14px;
+            color: #fff;
+            border: 2px solid var(--border-light);
+            position: relative;
+        }
+
+        .brake-circle.large {
+            width: 120px;
+            height: 120px;
+            background: rgba(34,197,94,0.1);
+            border-color: var(--green);
+            color: var(--green);
+        }
+
+        .brake-circle.medium {
+            width: 100px;
+            height: 100px;
+            background: rgba(245,158,11,0.1);
+            border-color: var(--amber);
+            color: var(--amber);
+        }
+
+        .brake-circle.small {
+            width: 80px;
+            height: 80px;
+            background: rgba(239,68,68,0.1);
+            border-color: var(--red);
+            color: var(--red);
+        }
+
+        .brake-label {
+            position: absolute;
+            bottom: -28px;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        footer {
+            padding: 48px 0;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        footer .sources {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px 20px;
+            margin-top: 12px;
+        }
+
+        footer .sources a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 12px;
+            transition: color 0.2s;
+        }
+
+        footer .sources a:hover { color: var(--accent); }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        .fade-in-left {
+            opacity: 0;
+            transform: translateX(-30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in-left.visible { opacity: 1; transform: translateX(0); }
+
+        .fade-in-right {
+            opacity: 0;
+            transform: translateX(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in-right.visible { opacity: 1; transform: translateX(0); }
+
+        .stagger > * {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+        }
+
+        .stagger.visible > *:nth-child(1) { transition-delay: 0s; }
+        .stagger.visible > *:nth-child(2) { transition-delay: 0.1s; }
+        .stagger.visible > *:nth-child(3) { transition-delay: 0.2s; }
+        .stagger.visible > *:nth-child(4) { transition-delay: 0.3s; }
+        .stagger.visible > *:nth-child(5) { transition-delay: 0.4s; }
+        .stagger.visible > *:nth-child(6) { transition-delay: 0.5s; }
+
+        .stagger.visible > * { opacity: 1; transform: translateY(0); }
+
+        @media (max-width: 900px) {
+            .hero-content { grid-template-columns: 1fr; gap: 40px; }
+            .hero-visual { order: -1; }
+            .specs-showcase { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+            .verdict { padding: 32px 24px; }
+            section { padding: 60px 0; }
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 0 16px; }
+            .compare-table th, .compare-table td { padding: 10px 12px; font-size: 12px; }
+            .safety-grid { grid-template-columns: 1fr; }
+            .verdict-points { grid-template-columns: 1fr; }
+            .hero { padding: 100px 0 60px; }
+        }
+
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent), #ffb347);
+            z-index: 101;
+            transition: width 0.1s;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 24px;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        @media (max-width: 900px) {
+            .nav-toggle { display: block; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(10,10,15,0.98);
+                backdrop-filter: blur(20px);
+                border-bottom: 1px solid var(--border);
+                padding: 20px 24px;
+                flex-direction: column;
+                gap: 16px;
+            }
+            .nav-links.open { display: flex; }
+        }
+
+        .danger-bar {
+            width: 100%;
+            height: 8px;
+            border-radius: 100px;
+            background: rgba(255,255,255,0.06);
+            overflow: hidden;
+            margin: 8px 0;
+        }
+
+        .danger-bar-fill {
+            height: 100%;
+            border-radius: 100px;
+            transition: width 1s ease-out;
+        }
+
+        .danger-bar-fill.high { background: linear-gradient(90deg, var(--red), #f87171); width: 85%; }
+        .danger-bar-fill.medium { background: linear-gradient(90deg, var(--amber), #fbbf24); width: 50%; }
+        .danger-bar-fill.low { background: linear-gradient(90deg, var(--green), #4ade80); width: 20%; }
+    </style>
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+    <div class="bg-glow-2"></div>
+
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">⚡ <span>Ultra</span>Compare</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#comparison">Comparison</a></li>
+                <li><a href="#specs">Specs</a></li>
+                <li><a href="#safety">Safety</a></li>
+                <li><a href="#verdict">Verdict</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="fade-in-left">
+                    <div class="hero-badge">🦘 AUD · km/h</div>
+                    <h1>2025 Ultra Bee<br><span class="highlight">The Upgrade You Deserve</span></h1>
+                    <p>Your current eMTB hits 110 km/h on a hardtail frame with 180mm brake rotors and zero safety electronics. The 2025 Ultra Bee is built from the ground up for that speed — with the brakes, suspension, and safety systems to match.</p>
+                    <div class="hero-actions">
+                        <a href="#comparison" class="btn btn-primary">See Full Comparison ↓</a>
+                        <a href="#safety" class="btn btn-secondary">Why It's Safer</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-right">
+                    <div class="hero-card-stack">
+                        <div class="hero-card">
+                            <h3>2025 Surron Ultra Bee HP</h3>
+                            <div class="hero-stat-row">
+                                <div class="hero-stat">
+                                    <div class="hero-stat-label">Peak Power</div>
+                                    <div class="hero-stat-value accent">21 kW</div>
+                                </div>
+                                <div class="hero-stat">
+                                    <div class="hero-stat-label">Battery</div>
+                                    <div class="hero-stat-value accent">74V 60Ah</div>
+                                </div>
+                                <div class="hero-stat">
+                                    <div class="hero-stat-label">Range</div>
+                                    <div class="hero-stat-value green">113 km</div>
+                                </div>
+                                <div class="hero-stat">
+                                    <div class="hero-stat-label">Top Speed</div>
+                                    <div class="hero-stat-value">95 km/h</div>
+                                </div>
+                            </div>
+                            <div class="hero-verdict">
+                                ✅ 240 mm brakes · Full suspension · Traction control · Crash cutoff · Purpose-built frame
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="quote-section">
+        <div class="container">
+            <div class="quote-block fade-in">
+                <blockquote>"The 2025 Ultra Bee isn't just more powerful — it's the first generation where the entire bike was engineered around the power it delivers. That's real safety engineering, not just a bigger motor bolted onto last year's frame."</blockquote>
+                <cite>— Cycle News, 2025 Surron Ultra Bee HP Review</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Comparison Table -->
+    <section id="comparison">
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-label">📊 Side by Side</div>
+                <h2 class="section-title">Complete Spec Comparison</h2>
+                <p class="section-subtitle">All prices in Australian dollars (AUD). All speeds in km/h. Every spec that matters, head to head.</p>
+            </div>
+
+            <div class="compare-wrapper fade-in">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>Specification</th>
+                            <th>
+                                <span class="model-badge badge-surron">2025</span>
+                                <span class="model-name">Ultra Bee HP</span>
+                                <span class="model-year">Surron — Purpose-Built Moto</span>
+                            </th>
+                            <th>
+                                <span class="model-badge badge-2024">2024</span>
+                                <span class="model-name">Ultra Bee</span>
+                                <span class="model-year">Surron — Previous Gen</span>
+                            </th>
+                            <th>
+                                <span class="model-badge badge-emtb">Your eMTB</span>
+                                <span class="model-name">Fathom 2 Conv.</span>
+                                <span class="model-year">Giant 2022 + CYC X1 Pro Gen 4</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="category-row"><td colspan="4">⚡ Performance</td></tr>
+                        <tr>
+                            <td>Peak Power</td>
+                            <td class="best">21 kW</td>
+                            <td>12.5 kW</td>
+                            <td>6 kW</td>
+                        </tr>
+                        <tr>
+                            <td>Continuous Power</td>
+                            <td class="best">18 kW</td>
+                            <td>8 kW</td>
+                            <td>3 kW</td>
+                        </tr>
+                        <tr>
+                            <td>Motor Type</td>
+                            <td class="best">Hairpin PMSM (new 2025)</td>
+                            <td>PMSM</td>
+                            <td>CYC X1 Pro Gen 4</td>
+                        </tr>
+                        <tr>
+                            <td>Torque (wheel)</td>
+                            <td class="best">511 Nm</td>
+                            <td>~350 Nm</td>
+                            <td>280 Nm</td>
+                        </tr>
+                        <tr>
+                            <td>Top Speed</td>
+                            <td>95 km/h</td>
+                            <td>~90 km/h</td>
+                            <td class="best">~110 km/h</td>
+                        </tr>
+                        <tr>
+                            <td>0–50 km/h</td>
+                            <td class="best">~2.0 sec</td>
+                            <td>~3.0 sec</td>
+                            <td>~4.5 sec</td>
+                        </tr>
+
+                        <tr class="category-row"><td colspan="4">🔋 Battery & Range</td></tr>
+                        <tr>
+                            <td>Battery Voltage</td>
+                            <td class="best">74V</td>
+                            <td>~60V</td>
+                            <td>65V</td>
+                        </tr>
+                        <tr>
+                            <td>Battery Capacity</td>
+                            <td class="best">60 Ah (4,440 Wh)</td>
+                            <td>~35 Ah</td>
+                            <td>20 Ah (1,300 Wh)</td>
+                        </tr>
+                        <tr>
+                            <td>Claimed Range</td>
+                            <td class="best">113 km</td>
+                            <td>~88 km</td>
+                            <td>20–60 km</td>
+                        </tr>
+                        <tr>
+                            <td>Real-World Trail Range</td>
+                            <td class="best">~95 km</td>
+                            <td>~65 km</td>
+                            <td>~30 km</td>
+                        </tr>
+                        <tr>
+                            <td>Charge Time (20–80%)</td>
+                            <td class="best">2.5 hrs</td>
+                            <td>~3 hrs</td>
+                            <td>~3 hrs</td>
+                        </tr>
+                        <tr>
+                            <td>Battery Integration</td>
+                            <td class="best">Fully integrated in frame</td>
+                            <td>Integrated in frame</td>
+                            <td class="worst">External mount</td>
+                        </tr>
+                        <tr>
+                            <td>Battery Lock</td>
+                            <td class="best">✅ Yes</td>
+                            <td>✅ Yes</td>
+                            <td class="worst">❌ No lock</td>
+                        </tr>
+
+                        <tr class="category-row"><td colspan="4">🔧 Chassis & Suspension</td></tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>88 kg</td>
+                            <td class="best">~85 kg</td>
+                            <td class="best">~35 kg</td>
+                        </tr>
+                        <tr>
+                            <td>Frame Type</td>
+                            <td class="best">Purpose-built moto frame</td>
+                            <td>Purpose-built moto frame</td>
+                            <td class="worst">Hardtail MTB (ALUXX Al)</td>
+                        </tr>
+                        <tr>
+                            <td>Rear Suspension</td>
+                            <td class="best">✅ Full suspension — 240 mm</td>
+                            <td>✅ Full suspension — 240 mm</td>
+                            <td class="worst">❌ Hardtail — no rear sus</td>
+                        </tr>
+                        <tr>
+                            <td>Front Travel</td>
+                            <td class="best">240 mm</td>
+                            <td>240 mm</td>
+                            <td>120–130 mm (XC fork)</td>
+                        </tr>
+                        <tr>
+                            <td>Suspension Tuning</td>
+                            <td class="best">Tuned for 88 kg / 21 kW</td>
+                            <td>Standard moto tuning</td>
+                            <td class="worst">MTB XC tuning — not for 110 km/h</td>
+                        </tr>
+
+                        <tr class="category-row"><td colspan="4">🛑 Brakes — CRITICAL SAFETY</td></tr>
+                        <tr>
+                            <td>Brake Calipers</td>
+                            <td class="best">4-piston hydraulic</td>
+                            <td>2-piston hydraulic</td>
+                            <td>Magura MT5 4-piston</td>
+                        </tr>
+                        <tr>
+                            <td>Front Rotor</td>
+                            <td class="best">240 mm</td>
+                            <td>~220 mm</td>
+                            <td class="worst">180 mm ⚠️</td>
+                        </tr>
+                        <tr>
+                            <td>Rear Rotor</td>
+                            <td class="best">240 mm</td>
+                            <td>~220 mm</td>
+                            <td class="worst">180 mm ⚠️</td>
+                        </tr>
+                        <tr>
+                            <td>Rotor Size vs Speed</td>
+                            <td class="best">✅ Matched to 95 km/h</td>
+                            <td>✅ Adequate for 90 km/h</td>
+                            <td class="worst">🚨 180 mm at 110 km/h — undersized</td>
+                        </tr>
+
+                        <tr class="category-row"><td colspan="4">🛡️ Safety & Electronics</td></tr>
+                        <tr>
+                            <td>Traction Control</td>
+                            <td class="best">✅ SRTC (3 levels)</td>
+                            <td class="cross">❌</td>
+                            <td class="cross">❌</td>
+                        </tr>
+                        <tr>
+                            <td>Regenerative Braking</td>
+                            <td class="best">✅ BERS</td>
+                            <td class="cross">❌</td>
+                            <td class="cross">❌</td>
+                        </tr>
+                        <tr>
+                            <td>Anti-Slip (ASR)</td>
+                            <td class="best">✅ 3 levels</td>
+                            <td class="cross">❌</td>
+                            <td class="cross">❌</td>
+                        </tr>
+                        <tr>
+                            <td>Crash Cutoff Sensor</td>
+                            <td class="best">✅ Auto kill on tip-over</td>
+                            <td class="cross">❌</td>
+                            <td class="cross">❌</td>
+                        </tr>
+                        <tr>
+                            <td>Ride Modes</td>
+                            <td class="best">6 (Eco/Daily/Sport/Turbo/Reverse/Crawl)</td>
+                            <td>3 modes</td>
+                            <td>App-adjustable</td>
+                        </tr>
+                        <tr>
+                            <td>Throttle Sensitivity Adj.</td>
+                            <td class="best">✅ 3 settings</td>
+                            <td class="cross">❌</td>
+                            <td>✅ App-adjustable</td>
+                        </tr>
+                        <tr>
+                            <td>Graduated Power</td>
+                            <td class="best">✅ Learn in Eco → grow to Turbo</td>
+                            <td>Limited</td>
+                            <td>✅ App configurable</td>
+                        </tr>
+
+                        <tr class="category-row"><td colspan="4">🎒 Convenience</td></tr>
+                        <tr>
+                            <td>Under-Seat Storage</td>
+                            <td class="best">✅ Charger compartment</td>
+                            <td class="cross">❌</td>
+                            <td class="cross">❌</td>
+                        </tr>
+                        <tr>
+                            <td>Reverse Mode</td>
+                            <td class="best">✅ Yes</td>
+                            <td class="cross">❌</td>
+                            <td class="cross">❌</td>
+                        </tr>
+
+                        <tr class="category-row"><td colspan="4">💰 Price (AUD)</td></tr>
+                        <tr>
+                            <td>Estimated Street Price</td>
+                            <td>$8,100–$9,100</td>
+                            <td class="best">~$7,000</td>
+                            <td>Already owned ✅</td>
+                        </tr>
+                        <tr>
+                            <td>Alibaba Price (AUD)</td>
+                            <td class="best">~$6400 - $6600</td>
+                            <td>—</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Upgrade Value</td>
+                            <td class="best">⭐⭐⭐⭐⭐</td>
+                            <td>⭐⭐⭐</td>
+                            <td>⭐⭐ (at these speeds)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Specs Cards -->
+    <section id="specs">
+        <div class="container">
+            <div class="section-header centered fade-in">
+                <div class="section-label">📋 At a Glance</div>
+                <h2 class="section-title">Three Bikes, Three Levels of Safety</h2>
+                <p class="section-subtitle">Your current eMTB hits 110 km/h with brakes and suspension designed for 40 km/h trail riding. The 2025 Ultra Bee is engineered for every km/h it delivers.</p>
+            </div>
+
+            <div class="specs-showcase stagger fade-in">
+                <div class="bike-col featured">
+                    <div class="bike-col-name">Ultra Bee HP</div>
+                    <div class="bike-col-year">2025 Surron</div>
+                    <div class="bike-col-price">$6400</div>
+                    <ul class="bike-col-specs">
+                        <li><span class="label">Motor</span><span class="value">21 kW Hairpin</span></li>
+                        <li><span class="label">Battery</span><span class="value">74V 60Ah · 4,440 Wh</span></li>
+                        <li><span class="label">Range</span><span class="value">113 km</span></li>
+                        <li><span class="label">Top Speed</span><span class="value">95 km/h</span></li>
+                        <li><span class="label">Suspension</span><span class="value">Full · 240 mm F/R</span></li>
+                        <li><span class="label">Brake Rotors</span><span class="value" style="color:var(--green)">240 mm ★</span></li>
+                        <li><span class="label">Traction Control</span><span class="value" style="color:var(--green)">✅ 3 levels</span></li>
+                        <li><span class="label">Crash Sensor</span><span class="value" style="color:var(--green)">✅ Yes</span></li>
+                        <li><span class="label">Weight</span><span class="value">88 kg (stable)</span></li>
+                    </ul>
+                    <a href="#verdict" class="btn btn-primary bike-col-cta">🏆 Best Upgrade</a>
+                </div>
+
+                <div class="bike-col">
+                    <div class="bike-col-name">Ultra Bee</div>
+                    <div class="bike-col-year">2024 Surron</div>
+                    <div class="bike-col-price">~$7,000</div>
+                    <ul class="bike-col-specs">
+                        <li><span class="label">Motor</span><span class="value">12.5 kW</span></li>
+                        <li><span class="label">Battery</span><span class="value">~60V ~35Ah</span></li>
+                        <li><span class="label">Range</span><span class="value">~88 km</span></li>
+                        <li><span class="label">Top Speed</span><span class="value">~90 km/h</span></li>
+                        <li><span class="label">Suspension</span><span class="value">Full · 240 mm F/R</span></li>
+                        <li><span class="label">Brake Rotors</span><span class="value" style="color:var(--amber)">~220 mm</span></li>
+                        <li><span class="label">Traction Control</span><span class="value" style="color:var(--red)">❌</span></li>
+                        <li><span class="label">Crash Sensor</span><span class="value" style="color:var(--red)">❌</span></li>
+                        <li><span class="label">Weight</span><span class="value">~85 kg</span></li>
+                    </ul>
+                </div>
+
+                <div class="bike-col">
+                    <div class="bike-col-name">Your eMTB</div>
+                    <div class="bike-col-year">Giant Fathom 2022 + CYC</div>
+                    <div class="bike-col-price">Already owned</div>
+                    <ul class="bike-col-specs">
+                        <li><span class="label">Motor</span><span class="value">6 kW CYC X1 Pro</span></li>
+                        <li><span class="label">Battery</span><span class="value">65V 20Ah · 1,300 Wh</span></li>
+                        <li><span class="label">Range</span><span class="value">20–60 km</span></li>
+                        <li><span class="label">Top Speed</span><span class="value" style="color:var(--red)">110 km/h ⚠️</span></li>
+                        <li><span class="label">Suspension</span><span class="value" style="color:var(--red)">Hardtail ❌</span></li>
+                        <li><span class="label">Brake Rotors</span><span class="value" style="color:var(--red)">180 mm 🚨</span></li>
+                        <li><span class="label">Traction Control</span><span class="value" style="color:var(--red)">❌</span></li>
+                        <li><span class="label">Crash Sensor</span><span class="value" style="color:var(--red)">❌</span></li>
+                        <li><span class="label">Weight</span><span class="value">~35 kg (light)</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Deep Dive -->
+    <section id="safety" class="safety-section">
+        <div class="container">
+            <div class="section-header centered fade-in">
+                <div class="section-label">🛡️ Safety First</div>
+                <h2 class="section-title">Why the 2025 Ultra Bee Is the Safer Choice</h2>
+                <p class="section-subtitle">Your current eMTB does 110 km/h on a hardtail MTB frame with 180 mm rotors and zero electronic safety aids. Here's why that matters — and why the Ultra Bee is engineered differently.</p>
+            </div>
+
+            <div class="safety-grid stagger fade-in">
+                <div class="safety-card win">
+                    <div class="safety-card-icon">🔋</div>
+                    <h3>Battery — 3.4x the Capacity, Fully Integrated</h3>
+                    <p>Your CYC A65 is <strong>65V 20Ah (1,300 Wh)</strong> mounted externally on a hardtail frame — exposed to rocks, water, and debris. The 2025 Ultra Bee uses a <strong>74V 60Ah (4,440 Wh) battery fully enclosed in the frame</strong>. That's <strong>3.4x the capacity</strong> for longer rides, higher voltage for better efficiency, and proper impact protection. No external wiring, no exposed cells.</p>
+                    <span class="winner-tag">🏆 Ultra Bee — 4,440 Wh integrated vs 1,300 Wh external</span>
+                </div>
+
+                <div class="safety-card danger">
+                    <div class="safety-card-icon">🛑</div>
+                    <h3>Brakes — 180 mm vs 240 mm (Critical)</h3>
+                    <p>You're running <strong>Magura MT5s with 180 mm rotors</strong> on a bike that hits <strong>110 km/h</strong>. That's dangerously undersized. The 2025 Ultra Bee has <strong>240 mm rotors front and rear</strong> — 33% larger diameter = significantly more braking torque + better heat dissipation. At high speed, 180 mm rotors will overheat and fade. 240 mm rotors are the right tool for the job.</p>
+
+                    <div class="brake-visual">
+                        <div class="brake-circle large">240 mm<span class="brake-label">Ultra Bee 2025</span></div>
+                        <div class="brake-circle medium">220 mm<span class="brake-label">Ultra Bee 2024</span></div>
+                        <div class="brake-circle small">180 mm<span class="brake-label">Your eMTB</span></div>
+                    </div>
+                    <span class="danger-tag">🚨 180 mm rotors at 110 km/h — high fade risk</span>
+                </div>
+
+                <div class="safety-card win">
+                    <div class="safety-card-icon">🏗️</div>
+                    <h3>Frame — Purpose-Built Moto vs Hardtail MTB</h3>
+                    <p>Your <strong>Giant Fathom 2022</strong> is an aluminium hardtail mountain bike — zero rear suspension, XC geometry, designed for pedalling, not 110 km/h. The 2025 Ultra Bee has a <strong>forged aluminium moto frame with 240 mm of full suspension travel</strong>. At speed, rear suspension keeps the tyre planted on rough ground. A hardtail skips and loses traction — that's how crashes happen.</p>
+                    <span class="winner-tag">🏆 Ultra Bee — Full suspension, moto-grade frame</span>
+                </div>
+
+                <div class="safety-card win">
+                    <div class="safety-card-icon">🧠</div>
+                    <h3>Safety Electronics — Only the Ultra Bee Has Them</h3>
+                    <p>Your eMTB has <strong>zero</strong> electronic safety systems. No traction control. No anti-slip. No regenerative braking. No crash cutoff. The 2025 Ultra Bee has <strong>all of them</strong>: SRTC traction control (3 levels), ASR anti-slip, BERS regenerative braking, and a crash sensor that automatically kills power if the bike tips over. These systems actively prevent crashes and reduce speed — they're not gimmicks.</p>
+                    <span class="winner-tag">🏆 Ultra Bee — Full electronic safety suite</span>
+                </div>
+
+                <div class="safety-card win">
+                    <div class="safety-card-icon">⚙️</div>
+                    <h3>Graduated Power — Learn Before You Send It</h3>
+                    <p>Your eMTB has a single power delivery curve — it's either on or off. The 2025 Ultra Bee has <strong>6 ride modes</strong>: start in <strong>Eco</strong> (gentle, low power), progress through <strong>Daily</strong> and <strong>Sport</strong>, and only use <strong>Turbo</strong> (21 kW) when you're ready. Plus <strong>Crawl mode</strong> for technical terrain and <strong>3 throttle sensitivity settings</strong>. This is a bike that grows with your skill — not one that demands full skill from day one.</p>
+                    <span class="winner-tag">🏆 Ultra Bee — 6 modes, adjustable throttle, learn at your pace</span>
+                </div>
+
+                <div class="safety-card danger">
+                    <div class="safety-card-icon">📊</div>
+                    <h3>Speed vs Equipment — The Mismatch</h3>
+                    <p>Let's be honest: <strong>110 km/h on a hardtail MTB with 180 mm brakes is risky</strong>. Here's where your current setup is out of its depth:</p>
+                    <ul style="margin-top: 12px; font-size: 14px; color: var(--text-secondary); line-height: 2; list-style: none;">
+                        <li>🚨 <strong>Brakes:</strong> 180 mm rotors → fade at sustained speed</li>
+                        <li>🚨 <strong>Suspension:</strong> Hardtail → rear wheel skips under braking</li>
+                        <li>🚨 <strong>Tyres:</strong> MTB tyres not rated for sustained 110 km/h</li>
+                        <li>🚨 <strong>Frame:</strong> Not designed for that speed or power</li>
+                        <li>🚨 <strong>Safety:</strong> Zero electronic aids if something goes wrong</li>
+                    </ul>
+                    <span class="danger-tag">⚠️ The 2025 Ultra Bee is engineered for this speed class</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verdict -->
+    <section id="verdict">
+        <div class="container">
+            <div class="section-header centered fade-in">
+                <div class="section-label">🏁 Mum-Approved Verdict</div>
+                <h2 class="section-title">Why the 2025 Ultra Bee Is the Smart Choice</h2>
+                <p class="section-subtitle">This isn't about more power — it's about having the right bike for the power you're already using.</p>
+            </div>
+
+            <div class="verdict fade-in">
+                <h3>🚀 The 2025 Surron Ultra Bee HP: Safer, Smarter, Built For It</h3>
+                <p>
+                    Your current eMTB conversion is <strong>fast</strong> — 110 km/h is genuinely impressive from a CYC X1 Pro on a Giant Fathom. But here's the thing: <strong>that speed demands equipment your bike doesn't have</strong>.
+                </p>
+                <p>
+                    180 mm brake rotors on a 35 kg hardtail doing 110 km/h means <strong>you're asking MTB components to do a moto job</strong>. No traction control. No rear suspension. No crash cutoff. No regen braking. Every time you ride, you're relying entirely on your own skill with zero electronic safety net.
+                </p>
+                <p>
+                    The <strong>2025 Ultra Bee HP</strong> is the opposite: <strong>everything is engineered for the speed it delivers</strong>.
+                </p>
+
+                <div class="verdict-points">
+                    <div class="verdict-point">
+                        <span class="verdict-point-icon">🛑</span>
+                        <div>
+                            <h4>240 mm Brakes — 33% Bigger</h4>
+                            <p>Your 180 mm rotors are undersized for 110 km/h. The Ultra Bee's 240 mm rotors won't fade when you need them most.</p>
+                        </div>
+                    </div>
+                    <div class="verdict-point">
+                        <span class="verdict-point-icon">🏗️</span>
+                        <div>
+                            <h4>Full Suspension — Not Hardtail</h4>
+                            <p>At speed, a hardtail skips and loses traction. 240 mm of rear travel keeps the wheel planted through every bump.</p>
+                        </div>
+                    </div>
+                    <div class="verdict-point">
+                        <span class="verdict-point-icon">🧠</span>
+                        <div>
+                            <h4>Safety Electronics</h4>
+                            <p>Traction control, anti-slip, regen braking, crash cutoff — your current bike has none of these. The Ultra Bee has all of them.</p>
+                        </div>
+                    </div>
+                    <div class="verdict-point">
+                        <span class="verdict-point-icon">🔋</span>
+                        <div>
+                            <h4>3.4x Battery, Integrated</h4>
+                            <p>Ride 95 km real-world instead of 30 km. Battery is frame-integrated and protected — not externally mounted.</p>
+                        </div>
+                    </div>
+                    <div class="verdict-point">
+                        <span class="verdict-point-icon">⚙️</span>
+                        <div>
+                            <h4>Grows With Your Skill</h4>
+                            <p>Start in Eco, progress to Turbo. 6 ride modes, adjustable throttle, crawl control. A bike that's safe for learning and capable when you're ready.</p>
+                        </div>
+                    </div>
+                    <div class="verdict-point">
+                        <span class="verdict-point-icon">💰</span>
+                        <div>
+                            <h4>Real Value</h4>
+                            <p>~$7,500–$9,100 AUD for a purpose-built 21 kW machine with full safety suite. You can't build this from an MTB for less — and you definitely can't build the safety systems.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 28px; padding: 24px 28px; background: var(--green-glow); border: 1px solid rgba(34,197,94,0.2); border-radius: 12px; text-align: center;">
+                    <p style="font-size: 20px; font-weight: 800; color: var(--green); margin-bottom: 8px;">
+                        ✅ The 2025 Surron Ultra Bee HP is the safer, smarter upgrade.
+                    </p>
+                    <p style="font-size: 15px; color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+                        You already have the speed. Now get the bike that's engineered for it — with the brakes, suspension, battery, and safety systems to match. Your mum will understand: it's not about going faster, it's about being safer at the speed you ride.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>All prices in Australian dollars (AUD). Exchange rate ~1 USD = 1.40 AUD. Data compiled from manufacturer specs, Cycle News, Surron AU, Freshly Charged, and Bonnell official pages.</p>
+            <div class="sources">
+                <a href="https://www.cyclenews.com/2025/06/article/2025-surron-ultra-bee-hp-review/" target="_blank" rel="noopener">Cycle News Review</a>
+                <a href="https://surrons.com.au/product/surron-ultra-bee-hp/" target="_blank" rel="noopener">Surron Australia</a>
+                <a href="https://static.giant-bicycles.com/pdf/giant-fathom-2-en-us-2613.pdf" target="_blank" rel="noopener">Giant Fathom 2022 Specs</a>
+                <a href="https://ridebonnell.com/products/bonnell-775-mx" target="_blank" rel="noopener">Bonnell 775 MX</a>
+                <a href="https://freshlycharged.com/reviews/408/2026-bonnell-775-mx-review" target="_blank" rel="noopener">Freshly Charged Review</a>
+            </div>
+            <p style="margin-top: 16px;">Built for research &amp; comparison. Always verify specs with official dealers. Ride within your limits.</p>
+        </div>
+    </footer>
+
+    <script>
+        const progressBar = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            progressBar.style.width = (scrollTop / docHeight * 100) + '%';
+        });
+
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('open'));
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right, .stagger').forEach(el => observer.observe(el));
+
+        const heroVisual = document.querySelector('.hero-visual');
+        if (heroVisual) {
+            document.addEventListener('mousemove', (e) => {
+                const x = (e.clientX / window.innerWidth - 0.5) * 10;
+                const y = (e.clientY / window.innerHeight - 0.5) * 10;
+                heroVisual.style.transform = `translate(${x}px, ${y}px)`;
+            });
+        }
+    </script>
+</body>
+</html>
